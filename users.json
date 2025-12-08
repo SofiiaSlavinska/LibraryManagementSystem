@@ -1,0 +1,42 @@
+[
+  {
+    "username": "john",
+    "password": "12345"
+  },
+  {
+    "username": "anna",
+    "password": "test123"
+  },
+  {
+    "username": "mark",
+    "password": "t1234"
+  },
+  {
+    "username": "sara",
+    "password": "12345"
+  },
+  {
+    "username": "john123",
+    "password": "abc123"
+  },
+  {
+    "username": "sam",
+    "password": "pass"
+  },
+  {
+    "username": "michael",
+    "password": "p1234"
+  },
+  {
+    "username": "mark",
+    "password": "hello1"
+  },
+  {
+    "username": "dan",
+    "password": "4321"
+  },
+  {
+    "username": "natalie",
+    "password": "b1234"
+  }
+]
